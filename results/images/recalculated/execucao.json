@@ -1,0 +1,25 @@
+{
+  "origem": "textos",
+  "sha256_entrada": "79289537297f89f47bf731c4e48888198d625642f3369641e78a23bfddfb9e77",
+  "ambiente": {
+    "Python": "3.13.18",
+    "sistema": "Linux",
+    "Java": "openjdk version \"21.0.13.1\" 2026-11-17",
+    "METEOR": "1.5 / pt",
+    "BERTScore": "bert-base-multilingual-cased / 9 / cpu / F1",
+    "pandas": "2.2.3",
+    "numpy": "2.4.6",
+    "openpyxl": "3.1.5",
+    "nltk": "3.9.1",
+    "rouge-score": "0.1.2",
+    "pycocoevalcap": "1.2",
+    "bert-score": "0.3.13",
+    "torch": "2.14.1+cpu",
+    "transformers": "4.48.3",
+    "tokenizers": "0.21.4"
+  },
+  "ddof": 1,
+  "fotografias": 3,
+  "medias_conferidas": 54,
+  "maior_diferenca_absoluta": 7.947285973752827e-08
+}

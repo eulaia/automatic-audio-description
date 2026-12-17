@@ -1,0 +1,19 @@
+{
+  "Python": "3.13.18",
+  "pacotes": {
+    "nltk": "3.9.1",
+    "pandas": "2.2.3",
+    "torch": "2.14.1+cpu",
+    "transformers": "4.48.3",
+    "bert-score": "0.3.13",
+    "pycocoevalcap": "1.2"
+  },
+  "sha256": {
+    "pares_por_segmento.csv": "251bc4a02c561a368b379acccc30f9f428428a4e5daa6ed4005b93995daee38d",
+    "metricas_por_modelo_video.csv": "0466b7347c9a9fa2de689aacea79d554997211a14216cc4a109f5eafe2bfc746"
+  },
+  "conferidos": 60,
+  "total": 60,
+  "ddof": 1,
+  "BLEU_4": "Corpus em Recalculados e Conferencia. Por sentença sem suavização nas demais abas."
+}
