@@ -1,0 +1,11 @@
+
+Descreva a imagem de maneira objetiva e concisa, com foco em facilitar a interpretação
+por um leitor de audiodescrição. Inclua os seguintes elementos:
+Foco Principal: Identifique o principal sujeito ou objeto da imagem. Perspectiva da Foto:
+Descreva a perspectiva da foto (ex: de frente, de lado, de cima, etc.) e o tipo de plano (ex: plano
+geral, plano médio, close-up, etc.). Enquadramento: Explique como os elementos principais
+estão posicionados e enquadrados na imagem. Plano de Fundo: Descreva o que está no fundo da
+imagem e como ele contribui para a cena. Iluminação: Explique a iluminação da cena e como ela
+afeta a percepção dos elementos na imagem. Contexto (se fornecido): Inclua detalhes sobre o
+local e a época, se disponíveis. Preciso que a resposta seja no formato de parágrafo completo e
+coerente, não faça em partes.
