@@ -1,0 +1,32 @@
+
+# APIs dos modelos
+openai
+google-genai
+
+# Modelos multimodais
+torch
+transformers
+accelerate
+bitsandbytes
+qwen-vl-utils
+sentencepiece
+huggingface-hub
+
+# Processamento de imagens e videos
+Pillow
+opencv-python
+matplotlib
+
+# Manipulacao de dados
+pandas
+numpy
+openpyxl
+
+# Metricas de avaliacao
+nltk
+rouge-score
+bert-score
+pycocoevalcap==1.2
+
+# Ambiente interativo
+ipython
